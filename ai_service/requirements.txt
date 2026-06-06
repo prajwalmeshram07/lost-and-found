@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+torch
+transformers
+faiss-cpu
+sentence-transformers
+Pillow
+python-multipart
+requests
+pydantic
