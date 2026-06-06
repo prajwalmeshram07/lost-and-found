@@ -1,0 +1,13 @@
+node_modules/
+.env
+dist/
+build/
+*.pyc
+__pycache__/
+venv/
+.venv/
+ai_service/models/*.bin
+ai_service/models/*.safetensors
+llm model/
+*.log
+.DS_Store
